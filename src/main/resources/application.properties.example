@@ -1,0 +1,4 @@
+spring.application.name=PMSweb
+spring.datasource.url=jdbc:postgresql://localhost:5432/PMC
+spring.datasource.username=<<Username>>
+spring.datasource.password=<<Password>>
